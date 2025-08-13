@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "title": "DeepSeek R1 (local)",
+      "model": "deepseek-r1:8b",
+      "apiBase": "http://localhost:11434",
+      "apiType": "ollama"
+    }
+  ]
+}
+
+
